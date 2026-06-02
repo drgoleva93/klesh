@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Памятка для родителей: Клещевой энцефалит и болезнь Лайма — 3 страницы (исходный текст)</title>
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* ---------- ОРИГИНАЛЬНЫЕ СТИЛИ (полностью сохранены) ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+            background-color: #2c5e2a;
+            background-image: radial-gradient(circle at 10% 20%, rgba(80, 140, 60, 0.3) 2%, transparent 2.5%),
+                              repeating-linear-gradient(45deg, rgba(60, 110, 40, 0.1) 0px, rgba(60, 110, 40, 0.1) 2px, transparent 2px, transparent 8px);
+            padding: 40px 20px;
+            line-height: 1.5;
+            color: #1e2f1c;
+            position: relative;
+            min-height: 100vh;
+        }
+
+        .bg-leaf, .bg-tick {
+            position: fixed;
+            font-size: 70px;
+            opacity: 0.15;
+            pointer-events: none;
+            z-index: 0;
+            user-select: none;
+        }
+
+        /* Контейнер для трёх страниц */
+        .pages-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 35px;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Каждая страница – как отдельный лист (сохраняет стиль .brochure) */
+        .page {
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(0px);
+            border-radius: 40px;
+            box-shadow: 0 25px 45px -12px rgba(0,0,0,0.35);
+            overflow: hidden;
+            padding: 35px 45px 50px 45px;
+            transition: all 0.2s;
+            border: 1px solid #cfe5c8;
+        }
+
+        /* Акцентные полосы для трёх страниц */
+        .page-1 { border-top: 8px solid #1c6e1a; }
+        .page-2 { border-top: 8px solid #2f73b0; }
+        .page-3 { border-top: 8px solid #e07c3c; }
+
+        /* Все оригинальные заголовки, блоки и т.д. остаются без изменений */
+        h1 {
+            font-size: 2.4rem;
+            color: #1c6e1a;
+            border-left: 10px solid #f4a261;
+            padding-left: 25px;
+            margin-bottom: 12px;
+            font-weight: 800;
+        }
+
+        .subhead {
+            color: #3c6e3a;
+            border-bottom: 2px solid #d4e2d0;
+            padding-bottom: 18px;
+            margin-bottom: 30px;
+            font-size: 1.15rem;
+            font-weight: 500;
+        }
+
+        h2 {
+            font-size: 1.7rem;
+            margin-top: 35px;
+            margin-bottom: 18px;
+            color: #2b7523;
+            background: #ecf9e8;
+            padding: 10px 18px;
+            border-radius: 60px;
+            font-weight: 700;
+            display: inline-block;
+            width: auto;
+        }
+
+        h3 {
+            font-size: 1.35rem;
+            margin: 25px 0 12px 0;
+            color: #3c8b2e;
+            font-weight: 600;
+        }
+
+        .vaccine-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 25px 0;
+            background: #fafff7;
+            border-radius: 28px;
+            padding: 15px 20px;
+            border: 1px solid #c2e0b8;
+        }
+        .vaccine-card {
+            flex: 1;
+            min-width: 220px;
+            background: white;
+            border-radius: 24px;
+            padding: 14px 18px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            border-left: 5px solid #f4a261;
+        }
+        .vaccine-card h4 {
+            color: #2b7523;
+            margin-bottom: 8px;
+            font-size: 1.2rem;
+        }
+
+        .alert-box {
+            background: #fff5e6;
+            border-left: 6px solid #e07c3c;
+            padding: 16px 24px;
+            border-radius: 28px;
+            margin: 25px 0;
+        }
+
+        .step-list {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+            margin: 20px 0;
+        }
+        .step {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            background: #f9fbf8;
+            padding: 14px 22px;
+            border-radius: 32px;
+            border: 1px solid #deecda;
+        }
+        .step-number {
+            background: #2b6e23;
+            color: white;
+            width: 34px;
+            height: 34px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 60px;
+            font-weight: bold;
+            flex-shrink: 0;
+        }
+        .note {
+            background: #fef5e8;
+            padding: 14px 22px;
+            border-radius: 24px;
+            font-size: 0.95rem;
+            border-left: 5px solid #f4a261;
+            margin: 20px 0;
+        }
+        .lyme-box {
+            background: #eef4fa;
+            border-left: 6px solid #2f73b0;
+            padding: 18px 24px;
+            border-radius: 28px;
+            margin: 25px 0;
+        }
+        ul, ol {
+            margin: 12px 0 18px 28px;
+        }
+        li {
+            margin: 8px 0;
+        }
+        hr {
+            margin: 35px 0 20px;
+            border: none;
+            height: 2px;
+            background: linear-gradient(90deg, #bddbb4, #f5e5c8, #bddbb4);
+        }
+        .footer-page {
+            margin-top: 45px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #5a7d55;
+            border-top: 1px dashed #caddc4;
+            padding-top: 28px;
+        }
+        .tick-warning {
+            background: #fff0f0;
+            border-radius: 24px;
+            padding: 8px 16px;
+            display: inline-block;
+            font-size: 0.9rem;
+        }
+
+        /* Навигационные кнопки */
+        .nav-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 25px;
+            flex-wrap: wrap;
+            z-index: 3;
+            position: relative;
+        }
+        .nav-btn {
+            background: white;
+            border: none;
+            padding: 12px 28px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 60px;
+            cursor: pointer;
+            transition: 0.2s;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            font-family: inherit;
+            color: #2d5729;
+        }
+        .nav-btn i { margin-right: 8px; }
+        .nav-btn:hover { background: #eef4e9; transform: translateY(-2px); }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+                margin: 0;
+            }
+            .bg-leaf, .bg-tick, .nav-buttons { display: none; }
+            .page {
+                background: white;
+                box-shadow: none;
+                padding: 15px 20px;
+                border-radius: 0;
+                border: 1px solid #ccc;
+                page-break-after: always;
+                break-inside: avoid;
+            }
+            .pages-container { gap: 0; }
+        }
+
+        @media (max-width: 750px) {
+            .page { padding: 20px; }
+            .step { flex-direction: column; align-items: flex-start; }
+            .vaccine-card { min-width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- декоративные элементы из оригинала -->
+<div class="bg-leaf" style="top: 5%; left: 2%;"><i class="fas fa-leaf"></i></div>
+<div class="bg-leaf" style="top: 20%; right: 1%; transform: rotate(25deg); font-size: 90px;"><i class="fas fa-seedling"></i></div>
+<div class="bg-leaf" style="bottom: 12%; left: 3%;"><i class="fas fa-leaf"></i></div>
+<div class="bg-leaf" style="top: 65%; right: 6%; transform: rotate(-15deg);"><i class="fas fa-tree"></i></div>
+<div class="bg-tick" style="bottom: 18%; right: 8%;"><i class="fas fa-bug"></i></div>
+<div class="bg-tick" style="top: 40%; left: 5%;"><i class="fas fa-spider"></i></div>
+<div class="bg-tick" style="top: 75%; right: 15%;"><i class="fas fa-bug"></i></div>
+<div class="bg-leaf" style="top: 80%; left: 12%;"><i class="fas fa-leaf"></i></div>
+<div class="bg-tick" style="bottom: 40%; left: 18%;"><i class="fas fa-bug"></i></div>
+
+<div class="nav-buttons">
+    <button class="nav-btn" onclick="document.getElementById('page1').scrollIntoView({behavior:'smooth'})"><i class="fas fa-syringe"></i> Страница 1 · Клещевой энцефалит. Вакцинация. </button>
+    <button class="nav-btn" onclick="document.getElementById('page2').scrollIntoView({behavior:'smooth'})"><i class="fas fa-bug"></i> Страница 2 · Болезнь Лайма. Как удалить клеща?</button>
+    <button class="nav-btn" onclick="document.getElementById('page3').scrollIntoView({behavior:'smooth'})"><i class="fas fa-shield-alt"></i> Страница 3 · Профилактика, диагностика, частые вопросы</button>
+</div>
+
+<div class="pages-container">
+    <!-- СТРАНИЦА 1 – исходный текст до раздела "Болезнь Лайма" -->
+    <div class="page page-1" id="page1">
+        <h1>🕷️ Клещевой энцефалит и болезнь Лайма <br> <span style="font-size: 1.4rem;">методическое пособие для родителей</span></h1>
+        <div class="subhead">Как распознать, защитить и правильно действовать. Вакцинация + экстренная профилактика</div>
+
+        <h2>🧠 Что такое клещевой энцефалит?</h2>
+        <p>Тяжёлое вирусное поражение центральной нервной системы (головной и спинной мозг). Может привести к инвалидности и смерти. Передаётся через укус клеща (со слюной) или реже — сырое молоко заражённых коз/коров.</p>
+        <ul>
+            <li><strong>Инкубация:</strong> 2–30 дней (чаще 7–14).</li>
+            <li><strong>Сезон:</strong> апрель–октябрь, пик май–июнь и август–сентябрь.</li>
+        </ul>
+        <div class="alert-box">
+            <strong>⚠️ Симптомы клещевого энцефалита:</strong> резкий подъём температуры 38–40°C, сильная головная боль, рвота, ломота, светобоязнь, судороги, параличи. При появлении — срочно к врачу!
+        </div>
+
+        <h2>💉 Вакцинация против клещевого энцефалита — главная защита</h2>
+        <p>Специфического лечения нет, а вакцины безопасны (инактивированные). Входят в календарь по эпидпоказаниям. Эффективность после полного курса — <strong>95–98%</strong>.</p>
+
+        <div class="vaccine-grid">
+            <div class="vaccine-card"><h4>🇷🇺 Клещ-Э-Вак</h4> Дети: 1–16 лет — 0,25 мл<br>Взрослые: 0,5 мл</div>
+            <div class="vaccine-card"><h4>🇷🇺 Энцевир Нео</h4> Дети 3–17 лет — 0,25 мл<br>Взрослый Энцевир — 0,5 мл</div>
+            <div class="vaccine-card"><h4>🇦🇹 ФСМЕ-Иммун Джуниор</h4> С 1 года до 16 лет — детская доза</div>
+            <div class="vaccine-card"><h4>🇩🇪 Энцепур детский</h4> С 1 года — детская доза</div>
+            <div class="vaccine-card"><h4>🇷🇺 Вакцина культуральная</h4> С 3 лет — 0,5 мл</div>
+        </div>
+
+        <h3>📅 Схемы вакцинации (для всех вакцин)</h3>
+        <ul>
+            <li><strong>Плановая:</strong> 1-я доза → через 1–7 мес 2-я доза → через 12 мес 3-я доза (ревакцинация), далее каждые 3 года.</li>
+            <li><strong>Экстренная (ускоренная):</strong> 1-я доза → через 14 дней 2-я доза → через 12 мес 3-я доза.</li>
+            <li><strong>Важно:</strong> вакцины взаимозаменяемы. Если начали одной, вторую можно сделать другой. После пропуска ревакцинации достаточно одной прививки, курс не начинают заново.</li>
+            <li>Оптимально прививаться осенью–зимой, чтобы иммунитет сформировался до сезона.</li>
+        </ul>
+
+        <div class="note">
+            <i class="fas fa-syringe"></i> <strong>Примечание про экстренную профилактику иммуноглобулином:</strong> Непривитому ребёнку (в первые 96 ч после укуса) врач может предложить иммуноглобулин. Эта мера предусмотрена рекомендациями РФ, но <u>не даёт 100% гарантии</u>. Лучшее решение — прививка заранее.
+        </div>
+
+        <div class="footer-page">
+            <span><i class="fas fa-leaf"></i> Вакцинация — надёжный щит от энцефалита</span>
+            <span>Страница 1 из 3</span>
+        </div>
+    </div>
+
+    <!-- СТРАНИЦА 2 – исходный текст: Болезнь Лайма + вся инструкция удаления клеща -->
+    <div class="page page-2" id="page2">
+        <h2>🟢 Болезнь Лайма (клещевой боррелиоз)</h2>
+        <p>Бактериальная инфекция, поражающая кожу, суставы, нервы и сердце. <strong>Вакцины НЕ существует!</strong> Передаётся при укусе клеща (боррелии передаются не сразу, обычно через 12–24 ч питания).</p>
+        <div class="lyme-box">
+            <strong>🔴 Ранний симптом — мигрирующая эритема:</strong> красное кольцевидное пятно в месте укуса, которое расширяется (до 60 см). Может появиться через 3–30 дней.<br>
+            Другие симптомы: лихорадка, головная боль, увеличение лимфоузлов, усталость. Поздние проявления: артрит, невриты, нарушения ритма сердца.
+        </div>
+
+        <h3>💊 Экстренная профилактика болезни Лайма (только по назначению врача!)</h3>
+        <ul>
+            <li><strong>Детям старше 8 лет</strong> — доксициклин (однократно 200 мг или 4 мг/кг, макс 200 мг). Уменьшает риск в 12 раз.</li>
+            <li><strong>Детям младше 8 лет, беременным и при непереносимости доксициклина</strong> — амоксициллин или Амоксиклав (курс 5–20 дней по схеме врача).</li>
+            <li><strong>Важно:</strong> профилактика эффективна в первые 72 часа после укуса. Решение о приёме антибиотиков принимает врач после оценки риска (если клещ был присосан >24 ч, в эндемичном районе). Никогда не давайте антибиотики сами!</li>
+        </ul>
+
+        <h2>🕸️ Как правильно удалить клеща — пошагово</h2>
+        <div class="step-list">
+            <div class="step"><span class="step-number">1</span> <strong>Подготовка:</strong> наденьте перчатки, успокойте ребёнка. Не используйте масло, керосин, лак — это заставит клеща впрыснуть слюну.</div>
+            <div class="step"><span class="step-number">2</span> <strong>Захват пинцетом:</strong> возьмите тонкий пинцет или специальный крючок-выкручиватель. Захватите клеща <u>за головку (хоботок) у самой поверхности кожи</u> <strong> Не тяните за брюшко! </strong></div>
+            <div class="step"><span class="step-number">3</span> <strong>Вращательное движение:</strong> плавно вращайте клеща против часовой стрелки (2–3 оборота) и одновременно извлекайте вверх без рывков.</div>
+            <div class="step"><span class="step-number">4</span> Если нет пинцета — сделайте петлю из прочной нити, накиньте на хоботок, затяните и раскачивайте вверх.</div>
+            <div class="step"><span class="step-number">5</span> <strong>После удаления:</strong> обработайте ранку йодом, спиртом или перекисью. Если головка осталась — удалите как занозу стерильной иглой или обратитесь к врачу.</div>
+            <div class="step"><span class="step-number">6</span> Поместите клеща в герметичный контейнер с влажной ваткой (не высушивать) и отнесите в лабораторию (СЭС, травмпункт) для анализа на вирус КЭ и боррелии.</div>
+            <div class="step"><span class="step-number">7</span> <strong>Обязательно обратитесь к педиатру или инфекционисту</strong> в течение 96 часов для решения вопроса об экстренной профилактике (иммуноглобулин / антибиотики).</div>
+            <div class="step"><span class="step-number">8</span> <strong>Наблюдайте за ребёнком 30 дней:</strong> каждый день осматривайте место укуса, измеряйте температуру. При покраснении, увеличении пятна, лихорадке — срочно к врачу.</div>
+        </div>
+
+        <div class="footer-page">
+            <span><i class="fas fa-clock"></i> Первые 72–96 часов критически важны</span>
+            <span>Страница 2 из 3</span>
+        </div>
+    </div>
+
+    <!-- СТРАНИЦА 3 – остальной исходный текст: неспецифическая профилактика, диагностика, частые вопросы, footer -->
+    <div class="page page-3" id="page3">
+        <h2>🌿 Как снизить риск укуса (для энцефалита и Болезни Лайма)</h2>
+        <ul>
+            <li><strong>Одежда:</strong> светлая, с длинными рукавами, штаны заправить в носки, головной убор.</li>
+            <li><strong>Репелленты:</strong> акарицидные (убивают) — только на одежду. Репеллентные (отпугивают) — на кожу по инструкции.</li>
+            <li><strong>Осмотры:</strong> каждые 20 минут в лесу и тщательный осмотр после прогулки (волосы, шея, подмышки, пах, за ушами).</li>
+        </ul>
+
+        <h2>🏥 Диагностика и лечение</h2>
+        <ul>
+            <li><strong>Клещевой энцефалит:</strong> ПЦР крови/ликвора, антитела. Специфического лекарства нет — стационар, симптоматическая терапия.</li>
+            <li><strong>Болезнь Лайма:</strong> ИФА, иммуноблот. Лечение — антибиотики (доксициклин, амоксициллин), курс 14–28 дней. При раннем лечении прогноз хороший.</li>
+        </ul>
+
+        <h2>❓ Частые вопросы родителей</h2>
+        <ul>
+            <li><strong>Можно ли заразиться, если клещ присосался на несколько минут?</strong> — Вирус энцефалита попадает мгновенно, боррелии — после 12–24 ч.</li>
+            <li><strong>Ребёнку 1 год — делать прививку?</strong> — Да, с 12 месяцев (Клещ-Э-Вак детский, ФСМЕ-Иммун Джуниор).</li>
+            <li><strong>Побочные эффекты вакцин?</strong> — Покраснение, припухлость, кратковременная температура. Серьёзные реакции крайне редки.</li>
+            <li><strong>Если клещ заражён, но ребёнок привит от энцефалита?</strong> — Риск минимален, вакцина защищает от тяжёлых форм.</li>
+            <li><strong>Как отличить эритему при Лайме?</strong> — Красное кольцо, расширяющееся от места укуса, часто с бледным центром. Сразу к врачу!</li>
+            <li><strong>Существует ли вакцина от болезни Лайма?</strong> — Нет, только неспецифическая защита.</li>
+        </ul>
+
+        <hr>
+
+        <div class="footer-page">
+            <p><i class="fas fa-leaf"></i> <i class="fas fa-bug"></i> Памятка составлена врачом педиатром  Голевой Наилей Рафиловной на основе клинических рекомендаций РФ, СанПиН 3.3686-21 и принципов доказательной медицины. <br>
+            <strong>Главная защита от клещевого энцефалита — вакцинация. От болезни Лайма — быстрая экстренная профилактика антибиотиками по назначению врача.</strong></p>
+            <p>📌 Распечатайте и сохраните дома. Знание алгоритма действий спасает жизнь!</p>
+            <span>Страница 3 из 3</span>
+        </div>
+    </div>
+</div>
+
+<script>
+    // небольшая корректировка для работы кнопок плавной прокрутки
+    document.querySelectorAll('.nav-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            const onclickAttr = btn.getAttribute('onclick');
+            if (onclickAttr) {
+                const match = onclickAttr.match(/getElementById\('([^']+)'\)/);
+                if (match) {
+                    document.getElementById(match[1]).scrollIntoView({ behavior: 'smooth' });
+                }
+            }
+        });
+    });
+</script>
+</body>
+</html>
